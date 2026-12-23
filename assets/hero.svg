@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-label="Anshika Sharma, backend and AI security engineer">
+  <style>
+    .title { font: 700 52px system-ui, -apple-system, Segoe UI, sans-serif; fill: #0A1428; }
+    .subtitle { font: 600 20px system-ui, -apple-system, Segoe UI, sans-serif; fill: #0A1428; }
+    .link { font: 700 22px system-ui, -apple-system, Segoe UI, sans-serif; fill: #0A1428; }
+  </style>
+  <rect width="900" height="300" rx="18" fill="#0A1428"/>
+  <text x="50" y="80" font-size="52" font-weight="700" fill="#FFFFFF">Anshika Sharma</text>
+  <text x="50" y="118" font-size="20" fill="#FFFFFF">Backend engineer building intelligent,</text>
+  <text x="50" y="145" font-size="20" fill="#FFFFFF">secure systems</text>
+  <path class="link" d="M230 205H280H440H650H700"/>
+  <rect class="b" x="50" y="170" width="180" height="70" rx="10" fill="#0A1428" stroke="#FF9933" stroke-width="3"/>
+  <rect class="b2" x="280" y="170" width="160" height="70" rx="10" fill="#0A1428" stroke="#138808" stroke-width="3"/>
+  <rect class="b3" x="490" y="170" width="160" height="70" rx="10" fill="#0A1428" stroke="#138808" stroke-width="3"/>
+  <rect class="b4" x="700" y="170" width="150" height="70" rx="10" fill="#0A1428" stroke="#138808" stroke-width="3"/>
+  <g text-anchor="middle">
+    <text x="140" y="210" font-size="18" font-weight="700" fill="#FFFFFF">Java Backend</text>
+    <text x="360" y="210" font-size="18" font-weight="700" fill="#FFFFFF">AI Systems</text>
+    <text x="570" y="210" font-size="18" font-weight="700" fill="#FFFFFF">Security</text>
+    <text x="775" y="210" font-size="18" font-weight="700" fill="#FFFFFF">NLP / CV</text>
+  </g>
+  <rect y="278" x="50" width="267" height="4" fill="#FF9933"/>
+  <rect y="278" x="317" width="266" height="4" fill="#FFFFFF"/>
+  <rect y="278" x="583" width="267" height="4" fill="#138808"/>
+  <metadata>Hero banner for Anshika Sharma</metadata>
+</svg>
