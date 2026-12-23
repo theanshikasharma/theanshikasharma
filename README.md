@@ -1,14 +1,14 @@
 <img src="assets/hero.svg" width="100%" alt="Anshika Sharma, backend and AI security engineer" />
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=900&color=FF9933&center=true&vCenter=true&width=700&lines=Java+Backend+Engineer;AI+%26+Security+Builder;Spring+Boot+%7C+PostgreSQL+%7C+MongoDB;NLP+%7C+Computer+Vision+%7C+Forensics" alt="Dynamic roles" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=900&color=B7C58A&center=true&vCenter=true&width=700&lines=Java+Backend+Engineer;AI+%26+Security+Builder;Spring+Boot+%7C+PostgreSQL+%7C+MongoDB;NLP+%7C+Computer+Vision+%7C+Forensics" alt="Dynamic roles" /></a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/anshikas-6605892ab/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/theanshikasharma"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-  <img src="https://img.shields.io/badge/SIH%202025-Finalist-FF9933?style=for-the-badge" alt="Smart India Hackathon 2025 finalist" />
-  <img src="https://komarev.com/ghpvc/?username=theanshikasharma&label=PROFILE+VIEWS&color=FF9933&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/badge/SIH%202025-Finalist-B7C58A?style=for-the-badge" alt="Smart India Hackathon 2025 finalist" />
+  <img src="https://komarev.com/ghpvc/?username=theanshikasharma&label=PROFILE+VIEWS&color=B7C58A&style=for-the-badge" alt="Profile views" />
 </p>
 
 <p align="center">
@@ -59,7 +59,7 @@
 </details>
 
 <details>
-<summary><b>HT Digital Streams</b>, user onboarding and authentication</summary>
+<summary><b>HT Digital Streams</b> (May–July 2025) · User onboarding and authentication</summary>
 <br />
 
 - OTP-based registration and login with Spring Boot and MongoDB
@@ -90,7 +90,7 @@ flowchart LR
 | IEEE Banasthali Vidyapith | Content Development Chair |
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&duration=3500&pause=1400&color=138808&center=true&vCenter=true&width=900&lines=%24+build+--secure+--scalable+--intelligent;%24+always_learning+%26+always_building" alt="Animated terminal message" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&duration=3500&pause=1400&color=B7C58A&center=true&vCenter=true&width=900&lines=%24+build+--secure+--scalable+--intelligent;%24+always_learning+%26+always_building" alt="Animated terminal message" />
 </p>
 
 <p align="center">

@@ -7,41 +7,44 @@
     .dot { animation: drift 5s ease-in-out infinite alternate; }
     .dot2 { animation: drift 7s ease-in-out infinite alternate-reverse; }
     .scan { animation: scan 4.5s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .glow, .dot, .dot2, .scan { animation: none; }
+    }
     @keyframes pulse { 0%,100% { opacity:.72 } 50% { opacity:1 } }
     @keyframes drift { from { transform: translateY(-5px) } to { transform: translateY(8px) } }
     @keyframes scan { 0%,100% { transform: translateX(-220px); opacity:.15 } 50% { transform: translateX(220px); opacity:.8 } }
   </style>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#07111F"/>
-      <stop offset=".55" stop-color="#0A1428"/>
-      <stop offset="1" stop-color="#10253F"/>
+      <stop stop-color="#10150F"/>
+      <stop offset=".55" stop-color="#1B2417"/>
+      <stop offset="1" stop-color="#283323"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#FF9933"/>
-      <stop offset=".5" stop-color="#FFFFFF"/>
-      <stop offset="1" stop-color="#138808"/>
+      <stop stop-color="#B7C58A"/>
+      <stop offset=".5" stop-color="#D6B77A"/>
+      <stop offset="1" stop-color="#718355"/>
     </linearGradient>
   </defs>
   <rect width="900" height="300" rx="18" fill="url(#bg)"/>
-  <circle class="dot" cx="820" cy="65" r="75" fill="#138808" opacity=".12"/>
-  <circle class="dot2" cx="770" cy="210" r="110" fill="#FF9933" opacity=".10"/>
-  <rect class="scan" x="450" y="35" width="2" height="220" fill="#FFFFFF" opacity=".35"/>
+  <circle class="dot" cx="820" cy="65" r="75" fill="#718355" opacity=".18"/>
+  <circle class="dot2" cx="770" cy="210" r="110" fill="#D6B77A" opacity=".10"/>
+  <rect class="scan" x="450" y="35" width="2" height="220" fill="#D6B77A" opacity=".35"/>
   <text class="title" x="50" y="82" fill="#FFFFFF">Anshika Sharma</text>
   <text class="subtitle" x="50" y="122" fill="#DDE7F5">Backend engineer building intelligent, secure systems</text>
   <rect x="50" y="145" width="800" height="3" rx="2" fill="url(#accent)" opacity=".9"/>
   <g text-anchor="middle" class="glow">
-    <rect x="50" y="175" width="180" height="62" rx="12" fill="#101E33" stroke="#FF9933" stroke-width="2"/>
-    <rect x="265" y="175" width="180" height="62" rx="12" fill="#101E33" stroke="#FFFFFF" stroke-width="2"/>
-    <rect x="480" y="175" width="180" height="62" rx="12" fill="#101E33" stroke="#138808" stroke-width="2"/>
-    <rect x="695" y="175" width="155" height="62" rx="12" fill="#101E33" stroke="#FF9933" stroke-width="2"/>
+    <rect x="50" y="175" width="180" height="62" rx="12" fill="#20291C" stroke="#B7C58A" stroke-width="2"/>
+    <rect x="265" y="175" width="180" height="62" rx="12" fill="#20291C" stroke="#D6B77A" stroke-width="2"/>
+    <rect x="480" y="175" width="180" height="62" rx="12" fill="#20291C" stroke="#718355" stroke-width="2"/>
+    <rect x="695" y="175" width="155" height="62" rx="12" fill="#20291C" stroke="#B7C58A" stroke-width="2"/>
     <text class="label" x="140" y="213" fill="#FFFFFF">Java Backend</text>
     <text class="label" x="355" y="213" fill="#FFFFFF">AI Systems</text>
     <text class="label" x="570" y="213" fill="#FFFFFF">Cybersecurity</text>
     <text class="label" x="772" y="213" fill="#FFFFFF">NLP / CV</text>
   </g>
-  <rect y="278" x="50" width="267" height="4" rx="2" fill="#FF9933"/>
-  <rect y="278" x="317" width="266" height="4" rx="2" fill="#FFFFFF"/>
-  <rect y="278" x="583" width="267" height="4" rx="2" fill="#138808"/>
+  <rect y="278" x="50" width="267" height="4" rx="2" fill="#B7C58A"/>
+  <rect y="278" x="317" width="266" height="4" rx="2" fill="#D6B77A"/>
+  <rect y="278" x="583" width="267" height="4" rx="2" fill="#718355"/>
   <metadata>Hero banner for Anshika Sharma</metadata>
 </svg>
