@@ -1,26 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-label="Anshika Sharma, backend and AI security engineer">
   <style>
-    .title { font: 700 52px system-ui, -apple-system, Segoe UI, sans-serif; fill: #0A1428; }
-    .subtitle { font: 600 20px system-ui, -apple-system, Segoe UI, sans-serif; fill: #0A1428; }
-    .link { font: 700 22px system-ui, -apple-system, Segoe UI, sans-serif; fill: #0A1428; }
+    .title { font: 700 52px system-ui, -apple-system, Segoe UI, sans-serif; }
+    .subtitle { font: 600 20px system-ui, -apple-system, Segoe UI, sans-serif; }
+    .label { font: 700 18px system-ui, -apple-system, Segoe UI, sans-serif; }
+    .glow { animation: pulse 3.2s ease-in-out infinite; }
+    .dot { animation: drift 5s ease-in-out infinite alternate; }
+    .dot2 { animation: drift 7s ease-in-out infinite alternate-reverse; }
+    .scan { animation: scan 4.5s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity:.72 } 50% { opacity:1 } }
+    @keyframes drift { from { transform: translateY(-5px) } to { transform: translateY(8px) } }
+    @keyframes scan { 0%,100% { transform: translateX(-220px); opacity:.15 } 50% { transform: translateX(220px); opacity:.8 } }
   </style>
-  <rect width="900" height="300" rx="18" fill="#0A1428"/>
-  <text x="50" y="80" font-size="52" font-weight="700" fill="#FFFFFF">Anshika Sharma</text>
-  <text x="50" y="118" font-size="20" fill="#FFFFFF">Backend engineer building intelligent,</text>
-  <text x="50" y="145" font-size="20" fill="#FFFFFF">secure systems</text>
-  <path class="link" d="M230 205H280H440H650H700"/>
-  <rect class="b" x="50" y="170" width="180" height="70" rx="10" fill="#0A1428" stroke="#FF9933" stroke-width="3"/>
-  <rect class="b2" x="280" y="170" width="160" height="70" rx="10" fill="#0A1428" stroke="#138808" stroke-width="3"/>
-  <rect class="b3" x="490" y="170" width="160" height="70" rx="10" fill="#0A1428" stroke="#138808" stroke-width="3"/>
-  <rect class="b4" x="700" y="170" width="150" height="70" rx="10" fill="#0A1428" stroke="#138808" stroke-width="3"/>
-  <g text-anchor="middle">
-    <text x="140" y="210" font-size="18" font-weight="700" fill="#FFFFFF">Java Backend</text>
-    <text x="360" y="210" font-size="18" font-weight="700" fill="#FFFFFF">AI Systems</text>
-    <text x="570" y="210" font-size="18" font-weight="700" fill="#FFFFFF">Security</text>
-    <text x="775" y="210" font-size="18" font-weight="700" fill="#FFFFFF">NLP / CV</text>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#07111F"/>
+      <stop offset=".55" stop-color="#0A1428"/>
+      <stop offset="1" stop-color="#10253F"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#FF9933"/>
+      <stop offset=".5" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#138808"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="300" rx="18" fill="url(#bg)"/>
+  <circle class="dot" cx="820" cy="65" r="75" fill="#138808" opacity=".08"/>
+  <circle class="dot2" cx="770" cy="210" r="110" fill="#FF9933" opacity=".06"/>
+  <rect class="scan" x="450" y="35" width="2" height="220" fill="#FFFFFF" opacity=".35"/>
+  <text class="title" x="50" y="82" fill="#FFFFFF">Anshika Sharma</text>
+  <text class="subtitle" x="50" y="122" fill="#DDE7F5">Backend engineer building intelligent, secure systems</text>
+  <rect x="50" y="145" width="800" height="3" rx="2" fill="url(#accent)" opacity=".9"/>
+  <g text-anchor="middle" class="glow">
+    <rect x="50" y="175" width="180" height="62" rx="12" fill="#101E33" stroke="#FF9933" stroke-width="2"/>
+    <rect x="265" y="175" width="180" height="62" rx="12" fill="#101E33" stroke="#FFFFFF" stroke-width="2"/>
+    <rect x="480" y="175" width="180" height="62" rx="12" fill="#101E33" stroke="#138808" stroke-width="2"/>
+    <rect x="695" y="175" width="155" height="62" rx="12" fill="#101E33" stroke="#FF9933" stroke-width="2"/>
+    <text class="label" x="140" y="213" fill="#FFFFFF">Java Backend</text>
+    <text class="label" x="355" y="213" fill="#FFFFFF">AI Systems</text>
+    <text class="label" x="570" y="213" fill="#FFFFFF">Cybersecurity</text>
+    <text class="label" x="772" y="213" fill="#FFFFFF">NLP / CV</text>
   </g>
-  <rect y="278" x="50" width="267" height="4" fill="#FF9933"/>
-  <rect y="278" x="317" width="266" height="4" fill="#FFFFFF"/>
-  <rect y="278" x="583" width="267" height="4" fill="#138808"/>
+  <rect y="278" x="50" width="267" height="4" rx="2" fill="#FF9933"/>
+  <rect y="278" x="317" width="266" height="4" rx="2" fill="#FFFFFF"/>
+  <rect y="278" x="583" width="267" height="4" rx="2" fill="#138808"/>
   <metadata>Hero banner for Anshika Sharma</metadata>
 </svg>
