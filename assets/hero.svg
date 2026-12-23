@@ -24,8 +24,8 @@
     </linearGradient>
   </defs>
   <rect width="900" height="300" rx="18" fill="url(#bg)"/>
-  <circle class="dot" cx="820" cy="65" r="75" fill="#138808" opacity=".08"/>
-  <circle class="dot2" cx="770" cy="210" r="110" fill="#FF9933" opacity=".06"/>
+  <circle class="dot" cx="820" cy="65" r="75" fill="#138808" opacity=".12"/>
+  <circle class="dot2" cx="770" cy="210" r="110" fill="#FF9933" opacity=".10"/>
   <rect class="scan" x="450" y="35" width="2" height="220" fill="#FFFFFF" opacity=".35"/>
   <text class="title" x="50" y="82" fill="#FFFFFF">Anshika Sharma</text>
   <text class="subtitle" x="50" y="122" fill="#DDE7F5">Backend engineer building intelligent, secure systems</text>

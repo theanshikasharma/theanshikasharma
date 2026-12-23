@@ -11,18 +11,39 @@
   <img src="https://komarev.com/ghpvc/?username=theanshikasharma&label=PROFILE+VIEWS&color=FF9933&style=for-the-badge" alt="Profile views" />
 </p>
 
-I'm a B.Tech Computer Science student and Java backend engineer. I work where **software systems, AI and security meet**: backend APIs, authentication, document intelligence, NLP, computer vision and applied research.
+<p align="center">
+  <b>B.Tech Computer Science student</b> · <b>Java backend engineer</b>
+  <br />
+  Building at the intersection of <b>software systems, AI and security</b>
+</p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,python,react,js,html,css,mongodb,postgres,git,github,linux" alt="Java, Spring, Python, React, JavaScript, HTML, CSS, MongoDB, PostgreSQL, Git, GitHub, Linux" />
 </p>
 
-## 🚀 What I'm working on
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3 align="center">⚙️ Backend Systems</h3>
+      <p align="center">Spring Boot · REST APIs · JWT · PostgreSQL · MongoDB</p>
+      <p align="center"><code>secure</code> <code>scalable</code> <code>layered</code></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">🤖 Intelligent Apps</h3>
+      <p align="center">LLMs · Document intelligence · NLP · Computer vision</p>
+      <p align="center"><code>research</code> <code>automation</code> <code>insights</code></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">🛡️ Digital Security</h3>
+      <p align="center">Cryptography · Forensics · Anomaly detection · Auth</p>
+      <p align="center"><code>tamper-evident</code> <code>defensive</code></p>
+    </td>
+  </tr>
+</table>
 
-- Building secure, scalable **Spring Boot** systems
-- Applying **LLMs and document intelligence** to real workflows
-- Exploring **AI-driven digital forensics**
-- Turning research ideas into reliable software
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=12,20,24&section=header" width="100%" alt="Section divider" />
+</p>
 
 ## 💼 Experience
 
@@ -68,16 +89,11 @@ flowchart LR
 | e-Yantra | Round 2 qualifier |
 | IEEE Banasthali Vidyapith | Content Development Chair |
 
-## 📊 GitHub activity
-
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=theanshikasharma&show_icons=true&hide_border=true&bg_color=0A1428&title_color=FF9933&icon_color=2FBF4A&text_color=FFFFFF" alt="GitHub statistics" />
-  <img width="49%" src="https://streak-stats.demolab.com/?user=theanshikasharma&hide_border=true&background=0A1428&ring=FF9933&fire=FF9933&currStreakLabel=FF9933&sideLabels=FFFFFF&dates=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub streak" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=theanshikasharma&layout=compact&hide_border=true&bg_color=0A1428&title_color=FF9933&text_color=FFFFFF" alt="Top languages" />
-  <img width="49%" src="https://github-profile-trophy.vercel.app/?username=theanshikasharma&theme=algolia&no-frame=true&no-bg=true&margin-w=4&row=1&column=4" alt="GitHub trophies" />
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=theanshikasharma&hide_border=true&bg_color=0A1428&color=FF9933&line=2FBF4A&point=FF9933" alt="Contribution activity" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&duration=3500&pause=1400&color=138808&center=true&vCenter=true&width=900&lines=%24+build+--secure+--scalable+--intelligent;%24+always_learning+%26+always_building" alt="Animated terminal message" />
 </p>
 
----
-
-<p align="center"><i>“Code with the precision of a soldier, innovate with the vision of a leader, and secure with the diligence of a guardian.”</i></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/anshikas-6605892ab/"><img src="https://img.shields.io/badge/Let's%20Connect-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="https://github.com/theanshikasharma"><img src="https://img.shields.io/badge/Explore-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub" /></a>
+</p>
